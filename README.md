@@ -20,6 +20,7 @@ Projeto feito para o **Desafio 01**: criar uma landing page responsiva, com HTML
 | **Sobre** (`<section id="sobre">`) | Quem somos e três valores da loja |
 | **História** (`<section id="historia">`) | A história das três irmãs em 4 capítulos (lista numerada `<ol>`) e uma caricatura delas |
 | **Produtos** (`<section id="produtos">`) | 4 cards (`<article>`): Presentes, Casa e decoração, Beleza e Acessórios |
+| **Destaques** (`<section id="destaques">`) | 4 produtos demonstrativos com foto real: porta escova multifuncional, luz de LED dupla, copo térmico de inox e ralador/fatiador |
 | **Galeria** (`<section id="galeria">`) | 6 imagens com `<figure>` e `<figcaption>` |
 | **Contato** (`<section id="contato">`) | WhatsApp, Instagram e e-mail dentro de `<address>` |
 | **Footer** (`<footer>`) | Nome, slogan e direitos autorais |
@@ -77,6 +78,7 @@ imagine-tudo/
 ├── img/
 │   ├── genio.webp              # Mascote (gênio) recortado do logo
 │   ├── irmas-caricatura.svg    # Caricatura das três irmãs
+│   ├── porta-escova.webp, luz-led.webp, copo-termico.webp, ralador.webp  # Fotos dos produtos demonstrativos
 │   └── *.svg                   # Ilustrações dos produtos e da galeria
 └── README.md
 ```
@@ -95,7 +97,9 @@ Usei o **Claude** (assistente de IA da Anthropic) como parceiro no projeto. Eu p
    → A IA tirou a **paleta de cores** do logo (roxo, rosa, coral, dourado e azul), recortou o gênio do logo para o header e o hero (em WebP, mais leve) e usou o slogan como título do hero.
 4. *"Incluir uma historinha contando a ideia do sonho de 3 irmãs, que desejavam ter independência financeira e buscavam uma vida melhor... uma ideia que saiu da caixinha. Essa foto, fazer como caricatura"* (enviei uma foto nossa na praia)
    → A IA escreveu a seção **História** em 4 capítulos e desenhou uma **caricatura em SVG** inspirada na foto (as três irmãs abraçadas no pôr do sol da praia).
-5. Pedido de imagens para a galeria
+5. *"Acrescente esses produtos como demonstrativos"* (enviei 4 fotos de produtos)
+   → A IA criou a seção **Produtos em destaque**, com as fotos otimizadas em WebP (mais leves), descrições tiradas das embalagens e o selo "Demonstrativo".
+6. Pedido de imagens para a galeria
    → A IA criou **ilustrações próprias em SVG** (presentes, casa, beleza, acessórios, festa e compra pelo celular), sem problema de direitos autorais.
 
 ### Como a IA ajudou
@@ -119,6 +123,7 @@ Usei o **Claude** (assistente de IA da Anthropic) como parceiro no projeto. Eu p
 ## ⚠️ Observações
 
 - Os contatos (WhatsApp, Instagram e e-mail) são **exemplos** e podem ser trocados pelos reais no `index.html`.
+- Os produtos em destaque são **demonstrativos**: as descrições foram tiradas das fotos e embalagens, e preço e disponibilidade são informados pelo contato.
 - As imagens da galeria são ilustrações. Quando a loja tiver fotos dos produtos, basta trocar os arquivos na pasta `img/` e atualizar o `alt`.
 
 ---
