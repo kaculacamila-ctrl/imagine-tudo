@@ -17,7 +17,8 @@ Projeto feito para o **Desafio 01**: criar uma landing page responsiva, com HTML
 |---|---|
 | **Header** (`<header>` + `<nav>`) | Logo do gênio, nome da loja e menu com links para cada seção |
 | **Hero** (`<section id="inicio">`) | Título principal (`<h1>`), descrição curta e dois botões de chamada para ação (CTA) |
-| **Sobre** (`<section id="sobre">`) | A história das três irmãs e três valores da loja |
+| **Sobre** (`<section id="sobre">`) | Quem somos e três valores da loja |
+| **História** (`<section id="historia">`) | A história das três irmãs em 4 capítulos (lista numerada `<ol>`) e uma caricatura delas |
 | **Produtos** (`<section id="produtos">`) | 4 cards (`<article>`): Presentes, Casa e decoração, Beleza e Acessórios |
 | **Galeria** (`<section id="galeria">`) | 6 imagens com `<figure>` e `<figcaption>` |
 | **Contato** (`<section id="contato">`) | WhatsApp, Instagram e e-mail dentro de `<address>` |
@@ -75,6 +76,7 @@ imagine-tudo/
 │   └── style.css       # Todos os estilos
 ├── img/
 │   ├── genio.webp              # Mascote (gênio) recortado do logo
+│   ├── irmas-caricatura.svg    # Caricatura das três irmãs
 │   └── *.svg                   # Ilustrações dos produtos e da galeria
 └── README.md
 ```
@@ -91,7 +93,9 @@ Usei o **Claude** (assistente de IA da Anthropic) como parceiro no projeto. Eu p
    → Com isso a IA escreveu a seção **Sobre** e o tom dos textos.
 3. *"Esse seria o logo da loja"* (enviei a imagem do logo do gênio)
    → A IA tirou a **paleta de cores** do logo (roxo, rosa, coral, dourado e azul), recortou o gênio do logo para o header e o hero (em WebP, mais leve) e usou o slogan como título do hero.
-4. Pedido de imagens para a galeria
+4. *"Incluir uma historinha contando a ideia do sonho de 3 irmãs, que desejavam ter independência financeira e buscavam uma vida melhor... uma ideia que saiu da caixinha. Essa foto, fazer como caricatura"* (enviei uma foto nossa na praia)
+   → A IA escreveu a seção **História** em 4 capítulos e desenhou uma **caricatura em SVG** inspirada na foto (as três irmãs abraçadas no pôr do sol da praia).
+5. Pedido de imagens para a galeria
    → A IA criou **ilustrações próprias em SVG** (presentes, casa, beleza, acessórios, festa e compra pelo celular), sem problema de direitos autorais.
 
 ### Como a IA ajudou
@@ -109,6 +113,7 @@ Usei o **Claude** (assistente de IA da Anthropic) como parceiro no projeto. Eu p
 - **`display: grid` com `repeat(n, 1fr)`:** divide o espaço em colunas iguais (2 no tablet, 3 ou 4 no desktop).
 - **`clamp()` nos títulos:** o tamanho da fonte cresce com a tela, mas fica entre um mínimo e um máximo.
 - **`position: sticky` no header:** o menu fica sempre visível no topo ao rolar a página.
+- **Contador CSS (`counter-reset` / `counter-increment`) na História:** os números 1, 2, 3 e 4 dos capítulos são gerados pelo CSS, sem escrever os números no HTML.
 - **`overflow-wrap: anywhere` no e-mail:** um texto longo quebra a linha e não cria rolagem horizontal no celular.
 
 ## ⚠️ Observações
