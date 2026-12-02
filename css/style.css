@@ -528,6 +528,35 @@ a:focus-visible {
   }
 }
 
+/* ---------- Produtos em destaque ---------- */
+.destaques {
+  background-color: var(--branco);
+  padding-top: 0;
+}
+
+.produto-imagem {
+  object-fit: contain;
+  background-color: #F7F7F8;
+}
+
+.produto-selo {
+  align-self: flex-start;
+  background-color: var(--dourado);
+  color: var(--roxo-escuro);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.card-corpo .produto-selo {
+  flex: none;
+  color: var(--roxo-escuro);
+}
+
 /* ==========================================================
    Responsividade (mobile first)
    ========================================================== */
