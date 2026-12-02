@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6A4FC8"/>
+      <stop offset="0.45" stop-color="#C2509A"/>
+      <stop offset="0.75" stop-color="#F07A5A"/>
+      <stop offset="1" stop-color="#F9A65A"/>
+    </linearGradient>
+    <linearGradient id="mar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8E7BC9"/>
+      <stop offset="1" stop-color="#5E6FB0"/>
+    </linearGradient>
+    <pattern id="zebra" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(25)">
+      <rect width="28" height="28" fill="#F2F0EE"/>
+      <path d="M0 6 Q7 2 14 6 T28 6 V11 Q21 8 14 11 T0 11Z" fill="#2B2A30"/>
+      <path d="M0 19 Q7 15 14 19 T28 19 V23 Q21 20 14 23 T0 23Z" fill="#2B2A30"/>
+    </pattern>
+  </defs>
+
+  <!-- céu do pôr do sol -->
+  <rect width="800" height="600" fill="url(#ceu)"/>
+  <g fill="#FFB38A" opacity="0.55">
+    <path d="M40 90 Q200 60 360 100 Q220 95 40 110Z"/>
+    <path d="M300 150 Q480 115 650 160 Q480 150 300 168Z"/>
+    <path d="M80 210 Q240 185 420 220 Q260 212 80 228Z"/>
+  </g>
+
+  <!-- mar, morro e areia -->
+  <rect y="300" width="800" height="70" fill="url(#mar)"/>
+  <path d="M520 305 Q580 255 640 270 Q690 280 720 305Z" fill="#3A2F5B"/>
+  <path d="M0 330 Q200 318 400 330 T800 330" stroke="#FFFFFF" stroke-width="4" fill="none" opacity="0.5"/>
+  <rect y="360" width="800" height="240" fill="#E8C9A8"/>
+
+  <!-- árvore -->
+  <path d="M700 600 L706 360 Q690 260 640 220 M706 360 Q740 260 780 230" stroke="#2B2350" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <g fill="#2B2350">
+    <ellipse cx="640" cy="200" rx="70" ry="28"/>
+    <ellipse cx="720" cy="170" rx="80" ry="30"/>
+    <ellipse cx="780" cy="215" rx="55" ry="24"/>
+    <ellipse cx="600" cy="235" rx="45" ry="18"/>
+  </g>
+
+  <!-- ===== Irmã da esquerda ===== -->
+  <path d="M120 600 Q125 470 230 455 Q335 470 340 600Z" fill="#F4C7C3"/>
+  <circle cx="230" cy="315" r="92" fill="#3B2418"/>
+  <circle cx="150" cy="300" r="34" fill="#3B2418"/>
+  <circle cx="148" cy="350" r="30" fill="#3B2418"/>
+  <circle cx="310" cy="300" r="34" fill="#3B2418"/>
+  <circle cx="314" cy="352" r="28" fill="#3B2418"/>
+  <rect x="210" y="380" width="40" height="70" rx="16" fill="#E2A985"/>
+  <ellipse cx="230" cy="330" rx="76" ry="86" fill="#EDB993"/>
+  <path d="M158 285 Q175 225 235 230 Q295 232 304 290 Q280 255 235 258 Q185 258 158 285Z" fill="#3B2418"/>
+  <path d="M190 312 Q202 302 214 312" stroke="#3A2A22" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M246 312 Q258 302 270 312" stroke="#3A2A22" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <circle cx="182" cy="345" r="13" fill="#F2948A" opacity="0.6"/>
+  <circle cx="278" cy="345" r="13" fill="#F2948A" opacity="0.6"/>
+  <path d="M190 360 Q230 405 270 360 Z" fill="#FFFFFF" stroke="#8E3B2E" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- ===== Irmã do meio (cabelo longo e liso) ===== -->
+  <path d="M300 470 Q300 330 400 300 Q500 330 500 470 L500 520 L300 520Z" fill="#2A1A14"/>
+  <path d="M290 600 Q295 480 400 468 Q505 480 510 600Z" fill="url(#zebra)"/>
+  <rect x="380" y="395" width="40" height="70" rx="16" fill="#E3A982"/>
+  <ellipse cx="400" cy="340" rx="74" ry="88" fill="#E8B08B"/>
+  <path d="M326 330 Q330 255 400 250 Q470 255 474 330 Q462 285 418 278 Q408 300 360 300 Q336 305 326 330Z" fill="#2A1A14"/>
+  <path d="M362 325 Q374 315 386 325" stroke="#3A2A22" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M414 325 Q426 315 438 325" stroke="#3A2A22" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <g fill="#B5694F" opacity="0.6"><circle cx="356" cy="350" r="2.5"/><circle cx="366" cy="356" r="2.5"/><circle cx="434" cy="350" r="2.5"/><circle cx="444" cy="356" r="2.5"/></g>
+  <circle cx="352" cy="360" r="12" fill="#F2948A" opacity="0.55"/>
+  <circle cx="448" cy="360" r="12" fill="#F2948A" opacity="0.55"/>
+  <path d="M364 372 Q400 415 436 372 Z" fill="#FFFFFF" stroke="#8E3B2E" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- braço da irmã da esquerda abraçando -->
+  <path d="M250 470 Q320 440 360 475" stroke="#F4C7C3" stroke-width="30" fill="none" stroke-linecap="round"/>
+  <circle cx="364" cy="478" r="15" fill="#EDB993"/>
+
+  <!-- ===== Irmã da direita (cachos e óculos) ===== -->
+  <path d="M460 600 Q465 480 570 466 Q675 480 680 600Z" fill="#33323A"/>
+  <path d="M488 520 L520 486 M500 540 L536 498" stroke="#D63B3B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M652 520 L620 486 M640 540 L604 498" stroke="#D63B3B" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#3B2418">
+    <circle cx="570" cy="290" r="88"/>
+    <circle cx="492" cy="285" r="38"/>
+    <circle cx="486" cy="340" r="34"/>
+    <circle cx="650" cy="285" r="38"/>
+    <circle cx="656" cy="340" r="34"/>
+    <circle cx="530" cy="225" r="34"/>
+    <circle cx="610" cy="225" r="34"/>
+    <circle cx="570" cy="212" r="34"/>
+  </g>
+  <rect x="550" y="395" width="40" height="70" rx="16" fill="#C98B62"/>
+  <ellipse cx="570" cy="340" rx="72" ry="86" fill="#D49A6E"/>
+  <path d="M500 300 Q520 255 570 262 Q620 255 640 300 Q610 282 570 286 Q530 282 500 300Z" fill="#3B2418"/>
+  <g fill="none" stroke="#1F1B24" stroke-width="6">
+    <rect x="518" y="310" width="44" height="32" rx="8"/>
+    <rect x="578" y="310" width="44" height="32" rx="8"/>
+    <path d="M562 322 Q570 316 578 322"/>
+  </g>
+  <circle cx="540" cy="327" r="5" fill="#3A2A22"/>
+  <circle cx="600" cy="327" r="5" fill="#3A2A22"/>
+  <circle cx="526" cy="364" r="12" fill="#E8806E" opacity="0.5"/>
+  <circle cx="614" cy="364" r="12" fill="#E8806E" opacity="0.5"/>
+  <path d="M534 372 Q570 415 606 372 Z" fill="#FFFFFF" stroke="#7A2F24" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- brilhos -->
+  <g fill="#F7C948">
+    <path d="M90 470 l6 14 14 6 -14 6 -6 14 -6 -14 -14 -6 14 -6z"/>
+    <path d="M720 460 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5z"/>
+  </g>
+</svg>
