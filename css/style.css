@@ -442,6 +442,92 @@ a:focus-visible {
   margin: 12px 0 0;
 }
 
+/* ---------- História das três irmãs ---------- */
+.historia {
+  background: linear-gradient(180deg, var(--fundo) 0%, #F3E9FF 100%);
+}
+
+.historia-conteudo {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.historia-imagem img {
+  width: 100%;
+  border-radius: var(--raio);
+  border: 4px solid var(--dourado);
+  box-shadow: var(--sombra);
+}
+
+.historia-imagem figcaption {
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--texto-suave);
+  margin-top: 10px;
+}
+
+.historia-passos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: capitulo;
+  display: grid;
+  gap: 18px;
+}
+
+.historia-passo {
+  counter-increment: capitulo;
+  position: relative;
+  background-color: var(--branco);
+  border-radius: var(--raio);
+  padding: 20px 20px 20px 76px;
+  box-shadow: var(--sombra);
+}
+
+.historia-passo::before {
+  content: counter(capitulo);
+  position: absolute;
+  left: 18px;
+  top: 20px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: var(--roxo);
+  color: var(--dourado);
+  font-family: 'Bree Serif', Georgia, serif;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.historia-passo h3 {
+  color: var(--roxo-escuro);
+  font-size: 1.2rem;
+  margin-bottom: 0.3em;
+}
+
+.historia-passo p {
+  margin: 0;
+  color: var(--texto-suave);
+}
+
+.historia-final {
+  text-align: center;
+  font-family: 'Bree Serif', Georgia, serif;
+  font-size: 1.3rem;
+  color: var(--rosa);
+  margin: 40px 0 0;
+}
+
+@media (min-width: 992px) {
+  .historia-conteudo {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
 /* ==========================================================
    Responsividade (mobile first)
    ========================================================== */
